@@ -11,8 +11,10 @@ away. No sign-up, no key, the repo is public.
 
 ## What is in here
 
-- `book/frankenstein.txt` — Mary Shelley's Frankenstein, the 1818 text.
-  The whole novel, one file.
+- `book/` — Mary Shelley's Frankenstein, the 1818 text. The whole novel,
+  split into letters and chapters, one file each, so the app can read it
+  (its per-file cap is 200KB and the novel in one file is 449KB).
+  `00-preface.txt` is the Project Gutenberg header.
 - `wiki/frankenstein-1931-film.md` — the Wikipedia entry for Frankenstein,
   the 1931 film directed by James Whale, Boris Karloff as the creature.
 - `wiki/young-frankenstein.md` — the Wikipedia entry for Young Frankenstein,
